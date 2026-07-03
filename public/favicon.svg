@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="EMI Calculator favicon">
+  <defs>
+    <linearGradient id="g" x1="10" x2="58" y1="8" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16a34a"/>
+      <stop offset="0.55" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#08111f"/>
+  <path d="M18 18h28a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6V24a6 6 0 0 1 6-6Z" fill="url(#g)"/>
+  <path d="M22 26h20M22 34h9M36 34h6M22 42h20" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://advanced-emi-calculator.vercel.app/sitemap.xml
